@@ -10,7 +10,6 @@ export default function Login({ onLogin }) {
       <div className="login-box">
         <h1>RIMEX</h1>
         <p>Building better wheels</p>
-
         <button onClick={handleLoginpage}>Login </button>
       </div>
     </div>
